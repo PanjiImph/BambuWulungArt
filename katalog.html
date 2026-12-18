@@ -1,0 +1,435 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk — PT. Bambu Wulung Art</title>
+  <meta
+    name="description"
+    content="Katalog lengkap 69 produk kerajinan bambu dan kayu resmi dari PT. Bambu Wulung Art, Slawi, Kabupaten Tegal: gazebo, furnitur, konstruksi, pyan plafon, dan souvenir bambu."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-bambu-wulung.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/katalog.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+  <a class="skip-link" href="#daftar-produk">Lewati ke daftar produk</a>
+
+  <!-- Navbar Konsisten -->
+  <header class="site-header is-solid" id="siteHeader">
+    <div class="container navbar-inner">
+      <a class="navbar-brand" href="index.html#beranda" aria-label="PT. Bambu Wulung Art — Beranda">
+        <img
+          src="assets/images/logo-bambu-wulung.svg"
+          alt="Logo PT. Bambu Wulung Art"
+          width="195"
+          height="48"
+        />
+      </a>
+
+      <nav class="navbar-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html#beranda">Beranda</a>
+        <a class="nav-link" href="index.html#profil">Profil Usaha</a>
+        <a class="nav-link active" href="katalog.html" aria-current="page">Katalog</a>
+        <a class="nav-link" href="index.html#cara-memesan">Cara Memesan</a>
+        <a class="nav-link" href="index.html#kontak">Kontak</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <button type="button" class="btn btn-outline-light" data-wa-general>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span>Hubungi Kami</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg id="iconMenuOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <svg id="iconMenuClose" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Dropdown -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Navigasi mobile" aria-hidden="true">
+    <div class="mobile-nav-list">
+      <a class="nav-link" href="index.html#beranda">Beranda</a>
+      <a class="nav-link" href="index.html#profil">Profil Usaha</a>
+      <a class="nav-link active" href="katalog.html" aria-current="page">Katalog</a>
+      <a class="nav-link" href="index.html#cara-memesan">Cara Memesan</a>
+      <a class="nav-link" href="index.html#kontak">Kontak</a>
+    </div>
+    <button type="button" class="btn btn-whatsapp" data-wa-general>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Hubungi Kami</span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- ====================================================================
+         BANNER KATALOG MODERN (Konsep Bambu Wulung Modern + Ornamen Garis & Siluet Bambu)
+         ==================================================================== -->
+    <section class="katalog-hero" aria-labelledby="katalogPageTitle">
+      <!-- Ornamen garis geometris ruas bambu modern -->
+      <div class="katalog-hero-lines" aria-hidden="true">
+        <svg viewBox="0 0 1440 360" preserveAspectRatio="none">
+          <g stroke="#C68D3D" stroke-width="1" opacity="0.22" fill="none">
+            <line x1="120" y1="0" x2="120" y2="360" />
+            <line x1="112" y1="115" x2="128" y2="115" stroke-width="2" />
+            <line x1="112" y1="245" x2="128" y2="245" stroke-width="2" />
+            <line x1="1320" y1="0" x2="1320" y2="360" />
+            <line x1="1312" y1="95" x2="1328" y2="95" stroke-width="2" />
+            <line x1="1312" y1="215" x2="1328" y2="215" stroke-width="2" />
+            <path d="M0,290 Q360,250 720,285 T1440,260" stroke="#F4E5CE" opacity="0.16" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Siluet Rumpun & Daun Bambu Sisi Kanan -->
+      <svg class="katalog-bamboo-silhouette katalog-bamboo-silhouette--right" viewBox="0 0 260 360" fill="none" aria-hidden="true">
+        <g fill="#C68D3D">
+          <rect x="172" y="18" width="11" height="342" rx="4" />
+          <rect x="204" y="48" width="9" height="312" rx="4" />
+          <rect x="230" y="92" width="8" height="268" rx="3" />
+        </g>
+        <g stroke="#27130B" stroke-width="3">
+          <line x1="170" y1="98" x2="185" y2="98" />
+          <line x1="170" y1="186" x2="185" y2="186" />
+          <line x1="170" y1="274" x2="185" y2="274" />
+          <line x1="202" y1="138" x2="215" y2="138" />
+          <line x1="202" y1="230" x2="215" y2="230" />
+        </g>
+        <g fill="#5C872E">
+          <path d="M174 88 C132 58 84 62 46 84 C88 88 134 94 174 88 Z" />
+          <path d="M174 114 C138 112 104 128 76 154 C116 144 150 132 174 114 Z" />
+          <path d="M206 132 C172 106 134 106 104 124 C140 128 176 134 206 132 Z" />
+          <path d="M174 196 C140 176 106 182 82 204 C118 202 150 202 174 196 Z" />
+          <path d="M232 152 C202 134 172 136 148 152 C178 156 206 158 232 152 Z" />
+        </g>
+      </svg>
+
+      <!-- Siluet Rumpun & Daun Bambu Sisi Kiri -->
+      <svg class="katalog-bamboo-silhouette katalog-bamboo-silhouette--left" viewBox="0 0 260 360" fill="none" aria-hidden="true">
+        <g fill="#C68D3D">
+          <rect x="172" y="18" width="11" height="342" rx="4" />
+          <rect x="204" y="58" width="9" height="302" rx="4" />
+        </g>
+        <g stroke="#27130B" stroke-width="3">
+          <line x1="170" y1="112" x2="185" y2="112" />
+          <line x1="170" y1="218" x2="185" y2="218" />
+        </g>
+        <g fill="#5C872E">
+          <path d="M174 104 C132 74 84 78 46 100 C88 104 134 110 174 104 Z" />
+          <path d="M174 148 C138 144 104 162 76 188 C116 178 150 166 174 148 Z" />
+        </g>
+      </svg>
+
+      <div class="container">
+        <div class="katalog-hero-inner">
+          <p class="katalog-eyebrow">Katalog Digital &bull; PT. Bambu Wulung Art</p>
+          <h1 class="katalog-hero-title" id="katalogPageTitle">
+            Koleksi Lengkap Kerajinan Bambu
+          </h1>
+          <p class="katalog-hero-desc">
+            Temukan 69 pilihan produk resmi mulai dari gazebo, furnitur, konstruksi, pyan plafon kulit bambu, hingga souvenir khas buatan pengrajin Slawi, Tegal.
+          </p>
+
+          <!-- Search Bar Real-Time -->
+          <div class="katalog-search-wrap" role="search" aria-label="Pencarian produk katalog">
+            <div class="katalog-search-box">
+              <svg class="katalog-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label class="sr-only" for="katalogSearchInput">Cari produk PT. Bambu Wulung Art</label>
+              <input
+                type="search"
+                id="katalogSearchInput"
+                class="katalog-search-input"
+                placeholder="Cari produk... (contoh: gazebo, peci, gelas, kursi, plafon)"
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="katalogSearchClear"
+                class="katalog-search-clear"
+                aria-label="Hapus pencarian"
+                hidden
+              >
+                &times;
+              </button>
+            </div>
+
+            <div class="katalog-quick-tags" aria-label="Kata kunci populer">
+              <span class="quick-tag-label">Pencarian cepat:</span>
+              <button type="button" class="quick-tag-btn" data-query="gazebo">Gazebo</button>
+              <button type="button" class="quick-tag-btn" data-query="peci">Peci</button>
+              <button type="button" class="quick-tag-btn" data-query="gelas">Gelas</button>
+              <button type="button" class="quick-tag-btn" data-query="kursi">Kursi</button>
+              <button type="button" class="quick-tag-btn" data-query="plafon">Plafon</button>
+              <button type="button" class="quick-tag-btn" data-query="rumah">Rumah Bambu</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pemisah Garis & Gelombang Bambu Modern Tipis -->
+    <div class="katalog-wave-strip" aria-hidden="true">
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L1440,18 C1180,44 920,8 620,28 C340,46 160,16 0,30 Z" fill="#4B2511" />
+        <path d="M0,26 C180,12 360,42 640,24 C940,4 1190,40 1440,14 L1440,22 C1190,46 940,12 640,32 C360,48 180,20 0,34 Z" fill="#5C872E" opacity="0.85" />
+        <path d="M0,30 C180,18 360,46 640,30 C940,10 1190,44 1440,20 L1440,48 L0,48 Z" fill="#F8F0E5" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         AREA DAFTAR PRODUK, FILTER KATEGORI & HASIL PENCARIAN
+         ==================================================================== -->
+    <section class="katalog-workspace" id="daftar-produk" aria-label="Daftar produk katalog">
+      <!-- Ornamen siluet daun bambu samar -->
+      <svg class="catalog-ornament catalog-ornament--top-right" viewBox="0 0 220 180" fill="currentColor" aria-hidden="true">
+        <path d="M210,10 C155,34 106,72 64,126" stroke="currentColor" stroke-width="2.5" fill="none" />
+        <path d="M168,30 C130,16 90,22 60,44 C98,48 134,46 168,30 Z" />
+        <path d="M138,60 C96,54 56,70 28,98 C72,94 110,82 138,60 Z" />
+        <path d="M180,68 C144,80 116,104 98,136 C134,122 162,98 180,68 Z" />
+      </svg>
+      <svg class="catalog-ornament catalog-ornament--bottom-left" viewBox="0 0 220 180" fill="currentColor" aria-hidden="true">
+        <path d="M210,10 C155,34 106,72 64,126" stroke="currentColor" stroke-width="2.5" fill="none" />
+        <path d="M168,30 C130,16 90,22 60,44 C98,48 134,46 168,30 Z" />
+        <path d="M138,60 C96,54 56,70 28,98 C72,94 110,82 138,60 Z" />
+      </svg>
+
+      <div class="container">
+        <!-- Toolbar Kategori & Informasi Hasil -->
+        <div class="katalog-toolbar">
+          <div class="catalog-filters" id="katalogFilters" role="group" aria-label="Filter kategori produk">
+            <button type="button" class="filter-btn is-active" data-category="Semua Produk" aria-pressed="true">
+              <span>Semua Produk</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Gazebo" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10 12 3l9 7"></path>
+                <path d="M6 10v10"></path>
+                <path d="M18 10v10"></path>
+                <path d="M3 20h18"></path>
+                <path d="M6 15h12"></path>
+              </svg>
+              <span>Gazebo</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Furnitur" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path>
+                <path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"></path>
+                <path d="M5 18v2"></path>
+                <path d="M19 18v2"></path>
+              </svg>
+              <span>Furnitur</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Konstruksi" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Konstruksi</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Pyan & Plafon" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="12" y1="3" x2="12" y2="21"></line>
+              </svg>
+              <span>Pyan &amp; Plafon</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Souvenir" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                <rect x="2" y="7" width="20" height="5"></rect>
+                <line x1="12" y1="22" x2="12" y2="7"></line>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+              </svg>
+              <span>Souvenir</span>
+            </button>
+            <button type="button" class="filter-btn" data-category="Lainnya" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              <span>Lainnya</span>
+            </button>
+          </div>
+
+          <div class="katalog-meta-bar">
+            <p id="katalogResultSummary" aria-live="polite">Memuat katalog produk...</p>
+            <button type="button" class="btn-reset-inline" id="katalogResetInline" hidden>
+              Reset Filter &amp; Pencarian
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Produk -->
+        <div class="catalog-grid" id="katalogPageGrid">
+          <div class="catalog-state" role="status">
+            <h3>Memuat Koleksi Produk...</h3>
+            <p>Mohon tunggu sebentar, daftar produk PT. Bambu Wulung Art sedang disiapkan.</p>
+          </div>
+        </div>
+
+        <!-- Kontrol Muat Lebih Banyak -->
+        <div class="catalog-load-more" id="katalogLoadMore" hidden>
+          <button type="button" class="btn btn-primary" id="btnKatalogLoadMore">
+            Tampilkan Lebih Banyak
+          </button>
+          <button type="button" class="btn btn-outline-dark" id="btnKatalogShowAll">
+            Tampilkan Semua
+          </button>
+        </div>
+
+        <!-- Banner CTA Konsultasi Pesanan Custom -->
+        <div class="katalog-custom-banner">
+          <div>
+            <h2>Butuh Ukuran Khusus atau Paket Wisata Custom?</h2>
+            <p>
+              Seluruh spesifikasi ukuran gazebo, rumah bambu, pyan plafon, maupun pemesanan souvenir dalam jumlah banyak dapat didiskusikan langsung dengan pemilik PT. Bambu Wulung Art.
+            </p>
+          </div>
+          <button type="button" class="btn btn-whatsapp" data-wa-general>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Konsultasi via WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Konsisten -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">PT. Bambu Wulung Art</p>
+          <p class="footer-brand-desc">
+            Kerajinan bambu dan kayu lokal yang menghadirkan kehangatan alami dan kekuatan tradisional melalui furnitur, gazebo, pyan plafon, konstruksi, dan souvenir bambu.
+          </p>
+          <p class="footer-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span id="footerLocationText">Slawi, Kabupaten Tegal, Jawa Tengah</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Menu Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#beranda">Beranda</a></li>
+            <li><a href="index.html#profil">Profil Usaha</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="index.html#cara-memesan">Cara Memesan</a></li>
+            <li><a href="index.html#kontak">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kategori Produk</h3>
+          <ul class="footer-links">
+            <li><a href="katalog.html?kategori=Gazebo" data-footer-category="Gazebo">Gazebo</a></li>
+            <li><a href="katalog.html?kategori=Furnitur" data-footer-category="Furnitur">Furnitur</a></li>
+            <li><a href="katalog.html?kategori=Konstruksi" data-footer-category="Konstruksi">Konstruksi</a></li>
+            <li><a href="katalog.html?kategori=Pyan%20%26%20Plafon" data-footer-category="Pyan & Plafon">Pyan &amp; Plafon</a></li>
+            <li><a href="katalog.html?kategori=Souvenir" data-footer-category="Souvenir">Souvenir</a></li>
+            <li><a href="katalog.html?kategori=Lainnya" data-footer-category="Lainnya">Lainnya</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kontak</h3>
+          <div class="footer-contact-items">
+            <button type="button" class="footer-wa-btn" data-wa-general>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span id="footerWaLabel">0857 4079 5471</span>
+            </button>
+            <div id="footerEmailContainer"></div>
+            <div id="footerSocialContainer"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; PT. Bambu Wulung Art. Hak Cipta Dilindungi.</p>
+        <p>Kerajinan Bambu &bull; Slawi, Kabupaten Tegal, Jawa Tengah</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Pratinjau WhatsApp (cadangan apabila mode pratinjau diaktifkan) -->
+  <div
+    class="wa-modal-backdrop"
+    id="waModalBackdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="waModalTitle"
+    aria-hidden="true"
+  >
+    <div class="wa-modal">
+      <div class="wa-modal-header">
+        <h3 id="waModalTitle">Pratinjau Draf Pesan WhatsApp</h3>
+        <button type="button" class="wa-modal-close" id="waModalClose" aria-label="Tutup pratinjau">&times;</button>
+      </div>
+      <div class="wa-modal-body">
+        <span class="wa-preview-label">Draf Pesan Otomatis</span>
+        <div class="wa-preview-bubble" id="waModalMessage"></div>
+        <span class="wa-preview-label">Format Tautan wa.me</span>
+        <div class="wa-preview-url" id="waModalUrl"></div>
+        <div class="wa-modal-actions">
+          <span class="copy-feedback" id="waCopyFeedback" aria-live="polite"></span>
+          <button type="button" class="btn btn-outline-dark" id="waModalCloseSecondary">Tutup</button>
+          <button type="button" class="btn btn-whatsapp" id="waCopyBtn">Salin Draf Pesan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/katalog.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

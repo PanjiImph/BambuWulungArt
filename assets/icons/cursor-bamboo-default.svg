@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bwArrowHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A6D957"/>
+      <stop offset="55%" stop-color="#6FA232"/>
+      <stop offset="100%" stop-color="#486E1D"/>
+    </linearGradient>
+    <linearGradient id="bwArrowStalk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87BA42"/>
+      <stop offset="55%" stop-color="#5C872E"/>
+      <stop offset="100%" stop-color="#3E5D1A"/>
+    </linearGradient>
+  </defs>
+  <!-- Daun bambu samping -->
+  <path d="M18.5 19.5 C21 15 24.5 11.5 28 9.5 C27 14 24.5 17.5 19.5 20 Z" fill="#6EA633" stroke="#233310" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M20.5 21.5 C24 20 27.5 19.5 30 20 C27.5 22.5 24 23.5 20 22.5 Z" fill="#88C144" stroke="#233310" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Batang bambu beruas -->
+  <path d="M9.5 12.5 L14 9 L26.5 23.5 C27.2 24.3 26.8 25.5 25.8 26.4 L24.5 27.5 C23.5 28.4 22.2 28.5 21.5 27.7 Z" fill="url(#bwArrowStalk)" stroke="#233310" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Garis ruas bambu -->
+  <path d="M13.5 16.5 L17.6 13.1" stroke="#E8C678" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M18.2 21.8 L22.2 18.4" stroke="#E8C678" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Mata panah ujung bambu -->
+  <path d="M2.2 2.2 L16.2 7.8 L12.3 10.6 L12.7 13.2 L10.2 12.8 L7.5 16.6 Z" fill="url(#bwArrowHead)" stroke="#233310" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

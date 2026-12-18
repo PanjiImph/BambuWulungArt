@@ -1,0 +1,313 @@
+/* ==========================================================================
+   BAMBU WULUNG ART - PRODUCT DETAIL PAGE STYLESHEET
+   ========================================================================== */
+
+.detail-page-main {
+  padding-top: calc(var(--navbar-height) + 32px);
+  padding-bottom: 84px;
+  background-color: var(--color-soft-beige);
+  min-height: 75vh;
+}
+
+/* Breadcrumb & Back Link */
+.detail-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.back-to-catalog {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-deep-brown);
+  font-size: 0.885rem;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.back-to-catalog:hover {
+  background-color: var(--color-cream);
+  border-color: var(--color-deep-brown);
+}
+
+.back-to-catalog svg {
+  width: 16px;
+  height: 16px;
+}
+
+.breadcrumb-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb-list a:hover {
+  color: var(--color-deep-brown);
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  opacity: 0.5;
+}
+
+/* Layout Utama Detail Produk */
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 44px;
+  align-items: start;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-soft);
+}
+
+.detail-media-wrap {
+  position: relative;
+}
+
+.detail-image-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-cream);
+  border: 1px solid rgba(72, 34, 15, 0.08);
+}
+
+.detail-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-media-note {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.84rem;
+  line-height: 1.58;
+  color: var(--color-text-muted);
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bamboo-green-soft);
+  color: var(--color-bamboo-green-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.detail-title {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: var(--color-dark-brown);
+  margin-bottom: 14px;
+}
+
+.detail-price-box {
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-soft-beige);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 20px;
+}
+
+.detail-price-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.detail-price-value {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-deep-brown);
+}
+
+.detail-price-value.is-unconfirmed {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--color-bamboo-green-dark);
+}
+
+.detail-availability {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.86rem;
+  color: var(--color-text-body);
+}
+
+.detail-availability svg {
+  width: 17px;
+  height: 17px;
+  color: var(--color-bamboo-green);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.detail-description {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--color-text-body);
+  margin-bottom: 24px;
+}
+
+.detail-specs-heading {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-deep-brown);
+  margin-bottom: 12px;
+}
+
+.detail-specs-list {
+  border-top: 1px solid var(--border-subtle);
+  margin-bottom: 26px;
+}
+
+.detail-specs-item {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+}
+
+.detail-specs-key {
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.detail-specs-val {
+  color: var(--color-dark-brown);
+}
+
+.detail-cta-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-cta-area .btn-whatsapp {
+  width: 100%;
+  min-height: 50px;
+  font-size: 0.98rem;
+}
+
+.detail-order-disclaimer {
+  font-size: 0.825rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  text-align: center;
+}
+
+/* State Produk Tidak Ditemukan */
+.detail-not-found {
+  text-align: center;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 64px 24px;
+  max-width: 620px;
+  margin: 24px auto;
+}
+
+.detail-not-found h1 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+}
+
+.detail-not-found p {
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+}
+
+/* Produk Lainnya */
+.related-products-section {
+  margin-top: 64px;
+}
+
+.related-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.related-header h2 {
+  font-size: 1.75rem;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 960px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 24px;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .detail-page-main {
+    padding-top: calc(var(--navbar-height) + 20px);
+    padding-bottom: 60px;
+  }
+
+  .detail-layout {
+    padding: 18px;
+  }
+
+  .detail-specs-item {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}

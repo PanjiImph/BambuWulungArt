@@ -1,0 +1,412 @@
+/* ==========================================================================
+   BAMBU WULUNG ART - HALAMAN KATALOG MODERN (katalog.html)
+   Konsep: Bambu Wulung Modern dengan Ornamen Garis Modern & Siluet Bambu
+   ========================================================================== */
+
+/* Hero Banner Katalog Bernuansa Bambu Wulung Modern */
+.katalog-hero {
+  position: relative;
+  padding-top: calc(var(--navbar-height) + 46px);
+  padding-bottom: 68px;
+  background: linear-gradient(135deg, #27130B 0%, #3C1D0E 52%, #4B2511 100%);
+  color: var(--color-soft-beige);
+  overflow: hidden;
+}
+
+/* Pola Garis-Garis Modern Tipis Menyerupai Ruas Bambu */
+.katalog-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(198, 141, 61, 0.08) 0px,
+      rgba(198, 141, 61, 0.08) 1px,
+      transparent 1px,
+      transparent 68px
+    ),
+    linear-gradient(
+      180deg,
+      rgba(198, 141, 61, 0.05) 0%,
+      transparent 55%,
+      rgba(20, 9, 4, 0.35) 100%
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Aksen Garis Horizontal Ruas Bambu Modern */
+.katalog-hero-lines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.katalog-hero-lines svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Siluet Batang & Daun Bambu Modern di Sisi Kiri & Kanan */
+.katalog-bamboo-silhouette {
+  position: absolute;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.24;
+}
+
+.katalog-bamboo-silhouette--right {
+  right: -12px;
+  height: 92%;
+  width: auto;
+}
+
+.katalog-bamboo-silhouette--left {
+  left: -18px;
+  height: 82%;
+  width: auto;
+  opacity: 0.16;
+  transform: scaleX(-1);
+}
+
+.katalog-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.katalog-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #E3B66E;
+  margin-bottom: 14px;
+}
+
+.katalog-eyebrow::before,
+.katalog-eyebrow::after {
+  content: "";
+  width: 28px;
+  height: 1.5px;
+  background-color: var(--color-golden-bamboo);
+  opacity: 0.75;
+}
+
+.katalog-hero-title {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  color: var(--color-soft-beige);
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.katalog-hero-desc {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: rgba(248, 240, 229, 0.84);
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+
+/* Search Bar Modern */
+.katalog-search-wrap {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.katalog-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-ivory);
+  border: 2px solid rgba(198, 141, 61, 0.45);
+  border-radius: var(--radius-pill);
+  padding: 5px 8px 5px 18px;
+  box-shadow: 0 14px 36px rgba(15, 7, 3, 0.28);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.katalog-search-box:focus-within {
+  border-color: var(--color-golden-bamboo);
+  box-shadow: 0 14px 38px rgba(15, 7, 3, 0.36), 0 0 0 4px rgba(198, 141, 61, 0.22);
+}
+
+.katalog-search-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-brown-mid);
+  flex-shrink: 0;
+  margin-right: 10px;
+}
+
+.katalog-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  color: var(--color-dark-brown);
+  padding: 10px 6px;
+  outline: none;
+}
+
+.katalog-search-input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 0.85;
+}
+
+.katalog-search-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background-color: rgba(72, 34, 15, 0.1);
+  color: var(--color-deep-brown);
+  font-size: 1.15rem;
+  line-height: 1;
+  margin-right: 4px;
+  transition: background-color var(--transition-fast);
+}
+
+.katalog-search-clear:hover {
+  background-color: rgba(72, 34, 15, 0.2);
+}
+
+.katalog-search-clear[hidden] {
+  display: none;
+}
+
+/* Kata Kunci Populer (Quick Search Chips) */
+.katalog-quick-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.quick-tag-label {
+  font-size: 0.78rem;
+  color: rgba(244, 229, 206, 0.72);
+  margin-right: 2px;
+}
+
+.quick-tag-btn {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(244, 229, 206, 0.25);
+  background-color: rgba(244, 229, 206, 0.08);
+  color: var(--color-cream);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.quick-tag-btn:hover {
+  background-color: rgba(198, 141, 61, 0.3);
+  border-color: var(--color-golden-bamboo);
+}
+
+/* Pemisah Garis & Gelombang Bambu Modern Tipis */
+.katalog-wave-strip {
+  position: relative;
+  margin-top: -1px;
+  line-height: 0;
+  background-color: #F8F0E5;
+  overflow: hidden;
+}
+
+.katalog-wave-strip svg {
+  display: block;
+  width: 100%;
+  height: 44px;
+}
+
+/* Area Utama Daftar Produk Katalog */
+.katalog-workspace {
+  position: relative;
+  padding: 44px 0 88px;
+  background-color: var(--color-soft-beige);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(72, 34, 15, 0.028) 0px,
+    rgba(72, 34, 15, 0.028) 1px,
+    transparent 1px,
+    transparent 96px
+  );
+  overflow: hidden;
+  min-height: 60vh;
+}
+
+.katalog-workspace .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Toolbar Filter & Ringkasan Katalog */
+.katalog-toolbar {
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 20px rgba(47, 25, 15, 0.05);
+}
+
+.katalog-toolbar .catalog-filters {
+  margin-bottom: 16px;
+}
+
+.katalog-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.katalog-meta-bar strong {
+  color: var(--color-dark-brown);
+}
+
+.btn-reset-inline {
+  border: none;
+  background: transparent;
+  color: var(--color-bamboo-green-dark);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  text-decoration: underline;
+}
+
+.btn-reset-inline:hover {
+  background-color: var(--color-bamboo-green-soft);
+}
+
+.btn-reset-inline[hidden] {
+  display: none;
+}
+
+/* Kartu Produk sedikit lebih tegas pada halaman katalog modern */
+.katalog-workspace .product-card {
+  background-color: var(--color-ivory);
+  border: 1px solid rgba(72, 34, 15, 0.1);
+  padding: 12px;
+  box-shadow: 0 4px 14px rgba(47, 25, 15, 0.04);
+}
+
+.katalog-workspace .product-card:hover {
+  border-color: rgba(198, 141, 61, 0.45);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Banner Konsultasi Custom di Bawah Katalog */
+.katalog-custom-banner {
+  margin-top: 56px;
+  position: relative;
+  background: linear-gradient(125deg, #3A1C0E 0%, #48220F 100%);
+  color: var(--color-soft-beige);
+  border-radius: var(--radius-lg);
+  padding: 34px 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(198, 141, 61, 0.25);
+}
+
+.katalog-custom-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(198, 141, 61, 0.08) 0px,
+    rgba(198, 141, 61, 0.08) 1px,
+    transparent 1px,
+    transparent 52px
+  );
+  pointer-events: none;
+}
+
+.katalog-custom-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.katalog-custom-banner h2 {
+  color: var(--color-soft-beige);
+  font-size: 1.55rem;
+  margin-bottom: 6px;
+}
+
+.katalog-custom-banner p {
+  color: rgba(248, 240, 229, 0.84);
+  font-size: 0.93rem;
+  max-width: 560px;
+}
+
+/* Responsif Halaman Katalog */
+@media (max-width: 768px) {
+  .katalog-hero {
+    padding-top: calc(var(--navbar-height) + 32px);
+    padding-bottom: 48px;
+  }
+
+  .katalog-bamboo-silhouette--left {
+    display: none;
+  }
+
+  .katalog-bamboo-silhouette--right {
+    opacity: 0.14;
+    height: 75%;
+  }
+
+  .katalog-toolbar {
+    padding: 16px;
+  }
+
+  .katalog-custom-banner {
+    padding: 26px 22px;
+  }
+
+  .katalog-custom-banner .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .katalog-search-box {
+    padding: 4px 6px 4px 14px;
+  }
+
+  .katalog-search-input {
+    font-size: 0.88rem;
+  }
+
+  .katalog-wave-strip svg {
+    height: 28px;
+  }
+}

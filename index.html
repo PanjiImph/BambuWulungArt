@@ -1,0 +1,799 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT. Bambu Wulung Art — Kerajinan Bambu Slawi, Kabupaten Tegal</title>
+  <meta
+    name="description"
+    content="Website profil dan katalog digital PT. Bambu Wulung Art di Slawi, Kabupaten Tegal, Jawa Tengah. Temukan kerajinan bambu, furnitur, gazebo, dan konstruksi bambu."
+  />
+
+  <!-- Tipografi Editorial & Modern -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-bambu-wulung.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <!-- ======================================================================
+       1. NAVBAR (Menyatu dengan background hero)
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar-inner">
+      <a class="navbar-brand" href="#beranda" aria-label="PT. Bambu Wulung Art — Beranda">
+        <img
+          src="assets/images/logo-bambu-wulung.svg"
+          alt="Logo PT. Bambu Wulung Art"
+          width="195"
+          height="48"
+        />
+      </a>
+
+      <nav class="navbar-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda" data-section="beranda" aria-current="page">Beranda</a>
+        <a class="nav-link" href="#profil" data-section="profil">Profil Usaha</a>
+        <a class="nav-link" href="katalog.html">Katalog</a>
+        <a class="nav-link" href="#cara-memesan" data-section="cara-memesan">Cara Memesan</a>
+        <a class="nav-link" href="#kontak" data-section="kontak">Kontak</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <button type="button" class="btn btn-outline-light" data-wa-general>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span>Hubungi Kami</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg id="iconMenuOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <svg id="iconMenuClose" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Dropdown -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Navigasi mobile" aria-hidden="true">
+    <div class="mobile-nav-list">
+      <a class="nav-link active" href="#beranda" data-section="beranda">Beranda</a>
+      <a class="nav-link" href="#profil" data-section="profil">Profil Usaha</a>
+      <a class="nav-link" href="katalog.html">Katalog</a>
+      <a class="nav-link" href="#cara-memesan" data-section="cara-memesan">Cara Memesan</a>
+      <a class="nav-link" href="#kontak" data-section="kontak">Kontak</a>
+    </div>
+    <button type="button" class="btn btn-whatsapp" data-wa-general>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Hubungi Kami</span>
+    </button>
+  </nav>
+
+  <main id="konten-utama">
+    <!-- ====================================================================
+         2. HERO SECTION
+         ==================================================================== -->
+    <section class="hero-section" id="beranda" aria-labelledby="heroHeading">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img
+          class="hero-bg-image"
+          src="assets/images/hero/hero-gazebo.jpg"
+          alt="Gazebo dan kerajinan bambu di lingkungan taman alami PT. Bambu Wulung Art"
+          data-fallback
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Kurva gelap lembut di puncak atas menyatukan navbar dengan hero -->
+      <svg class="hero-top-curve" viewBox="0 0 1440 98" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M0,0 L1440,0 L1440,56 C1220,92 1040,36 740,54 C440,72 220,30 0,68 Z"
+          fill="rgba(47, 25, 15, 0.28)"
+        />
+      </svg>
+
+      <!-- Aksen dedaunan bambu samar di sisi kiri atas -->
+      <svg class="hero-leaf-accent" viewBox="0 0 180 220" fill="none" aria-hidden="true">
+        <path d="M-10,12 C34,26 68,54 106,96" stroke="#4F6F28" stroke-width="3" stroke-linecap="round" />
+        <path d="M22,26 C56,14 96,20 128,42 C88,46 52,44 22,26 Z" fill="#4F6F28" />
+        <path d="M48,54 C86,52 124,68 152,96 C110,92 74,80 48,54 Z" fill="#5C872E" />
+        <path d="M20,66 C56,78 86,104 102,138 C66,122 38,98 20,66 Z" fill="#466A21" />
+        <path d="M4,104 C36,120 62,150 72,188 C42,166 18,138 4,104 Z" fill="#5C872E" />
+      </svg>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">PT. BAMBU WULUNG ART &bull; SLAWI, TEGAL</p>
+          <h1 class="hero-title" id="heroHeading">
+            Kerajinan Bambu Bernilai Estetika dan Fungsional
+          </h1>
+          <p class="hero-description">
+            Hadirkan kehangatan alami dan kekuatan tradisional melalui berbagai kerajinan bambu, furnitur, gazebo, dan konstruksi bambu dari PT. Bambu Wulung Art.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="katalog.html">
+              <span>Lihat Koleksi</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-outline-dark" href="#profil">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="8,5 19,12 8,19"></polygon>
+              </svg>
+              <span>Profil Kami</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. WAVE TRANSITION (SVG Organik Menyerupai Batang & Ruas Bambu)
+         ==================================================================== -->
+    <div class="bamboo-wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="bambooStalkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#D8A75A" />
+            <stop offset="45%" stop-color="#B68036" />
+            <stop offset="100%" stop-color="#6B3D18" />
+          </linearGradient>
+          <linearGradient id="bambooGreenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#486C23" />
+            <stop offset="50%" stop-color="#639032" />
+            <stop offset="100%" stop-color="#4B7025" />
+          </linearGradient>
+        </defs>
+
+        <!-- Lapisan hijau bambu organik di tepi atas -->
+        <path
+          d="M0,16 C160,54 310,64 490,42 C660,20 840,36 1020,54 C1185,70 1315,38 1440,14 L1440,88 L0,88 Z"
+          fill="url(#bambooGreenGrad)"
+        />
+
+        <!-- Lapisan utama batang bambu cokelat-keemasan -->
+        <path
+          d="M0,26 C165,64 315,72 495,50 C665,28 840,46 1020,62 C1190,77 1320,46 1440,22 L1440,88 L0,88 Z"
+          fill="url(#bambooStalkGrad)"
+        />
+
+        <!-- Bayangan cokelat gelap di sisi bawah batang bambu -->
+        <path
+          d="M0,44 C170,76 320,82 500,62 C670,42 840,58 1020,73 C1195,86 1325,60 1440,39 L1440,88 L0,88 Z"
+          fill="#3E1E0E"
+        />
+
+        <!-- Penutup latar Warm Cream menyatu ke section Keunggulan -->
+        <path
+          d="M0,52 C172,82 325,86 505,67 C675,49 845,65 1025,79 C1200,90 1330,68 1440,48 L1440,88 L0,88 Z"
+          fill="#F4E5CE"
+        />
+
+        <!-- Detail garis ruas bambu halus -->
+        <g stroke="#48220F" stroke-width="2.2" stroke-linecap="round" opacity="0.55">
+          <line x1="210" y1="53" x2="206" y2="71" />
+          <line x1="465" y1="45" x2="469" y2="63" />
+          <line x1="720" y1="35" x2="717" y2="53" />
+          <line x1="990" y1="55" x2="986" y2="73" />
+          <line x1="1250" y1="48" x2="1255" y2="66" />
+        </g>
+        <g stroke="#F4DFBA" stroke-width="1.4" stroke-linecap="round" opacity="0.5">
+          <line x1="213" y1="53" x2="209" y2="70" />
+          <line x1="468" y1="45" x2="472" y2="62" />
+          <line x1="723" y1="35" x2="720" y2="52" />
+          <line x1="993" y1="55" x2="989" y2="72" />
+          <line x1="1253" y1="48" x2="1258" y2="65" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         4. SECTION KEUNGGULAN USAHA
+         ==================================================================== -->
+    <section class="advantages-section" aria-label="Keunggulan PT. Bambu Wulung Art">
+      <div class="container">
+        <div class="advantages-grid">
+          <div class="advantage-item">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h2 class="advantage-title">Produk Berkualitas</h2>
+            <p class="advantage-desc">Bahan bambu pilihan dan sesuai kebutuhan.</p>
+          </div>
+
+          <div class="advantage-item">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m14.5 12.5-8 8a2.12 2.12 0 0 1-3-3l8-8"></path>
+                <path d="m16 16 6-6"></path>
+                <path d="m8 8 6-6"></path>
+                <path d="m9 7 8 8"></path>
+                <path d="m21 11-8-8"></path>
+              </svg>
+            </div>
+            <h2 class="advantage-title">Buatan Pengrajin Lokal</h2>
+            <p class="advantage-desc">Karya kerajinan yang dikerjakan oleh pengrajin lokal.</p>
+          </div>
+
+          <div class="advantage-item">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h2 class="advantage-title">Kuat dan Fungsional</h2>
+            <p class="advantage-desc">Produk dirancang untuk memenuhi kebutuhan penggunaan.</p>
+          </div>
+
+          <div class="advantage-item">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10a4 4 0 0 1 4-4h2v2a4 4 0 0 1-4 4h-2v-2Z"></path>
+                <path d="M12 12a4 4 0 0 0-4-4H6v2a4 4 0 0 0 4 4h2v-2Z"></path>
+                <path d="M12 10v6"></path>
+                <path d="M4 18c2-1 4-1 6 0s4 1 6 0 3-1 4 0"></path>
+              </svg>
+            </div>
+            <h2 class="advantage-title">Material Alami</h2>
+            <p class="advantage-desc">Memanfaatkan material bambu sebagai bahan utama.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. PROFIL USAHA (Layout Editorial 2 Kolom)
+         ==================================================================== -->
+    <section class="profile-section" id="profil" aria-labelledby="profileHeading">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="profile-media">
+            <div class="profile-image-frame">
+              <img
+                src="assets/images/profile/profil-joglo.jpg"
+                alt="Konstruksi Pendopo Joglo tradisional karya PT. Bambu Wulung Art"
+                loading="lazy"
+                decoding="async"
+                data-fallback
+              />
+            </div>
+            <div class="profile-image-caption">
+              <span>Pendopo Joglo &amp; Karya Konstruksi Tradisional</span>
+              <span>PT. Bambu Wulung Art</span>
+            </div>
+          </div>
+
+          <div class="profile-narrative">
+            <div class="section-header section-header--left">
+              <span class="section-accent-line" aria-hidden="true"></span>
+              <p class="section-eyebrow">Profil &amp; Kisah Usaha</p>
+              <h2 class="section-title" id="profileHeading">Bangkit Bersama Melalui Karya Bambu Wulung</h2>
+            </div>
+
+            <div class="profile-story-pillars" aria-label="Nilai utama PT. Bambu Wulung Art">
+              <div class="profile-pillar-item">
+                <span class="profile-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="profile-pillar-title">Kemandirian Inklusif</h3>
+                  <p class="profile-pillar-desc">
+                    Didirikan oleh Indra Era Vani, pengrajin penyandang disabilitas fisik yang membuktikan ketekunan dan keahlian mampu melahirkan karya bambu berdaya saing.
+                  </p>
+                </div>
+              </div>
+
+              <div class="profile-pillar-item">
+                <span class="profile-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="profile-pillar-title">Kolaborasi Pengrajin &amp; Generasi Penerus</h3>
+                  <p class="profile-pillar-desc">
+                    Menggabungkan pengrajin berpengalaman dengan pemuda-pemudi desa agar seni anyaman bambu wulung terus lestari dan mandiri secara ekonomi.
+                  </p>
+                </div>
+              </div>
+
+              <div class="profile-pillar-item">
+                <span class="profile-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="profile-pillar-title">Sentra Anyaman Dukuh Salam, Slawi</h3>
+                  <p class="profile-pillar-desc">
+                    Berakar dari sentra pengrajin bambu Desa Dukuh Salam yang menghasilkan pyan plafon, gazebo, tirai, lampu, furnitur, hingga souvenir untuk berbagai daerah.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <dl class="profile-meta-list">
+              <div class="profile-meta-item">
+                <dt>Nama UMKM</dt>
+                <dd>PT. Bambu Wulung Art</dd>
+              </div>
+              <div class="profile-meta-item">
+                <dt>Pemilik Usaha</dt>
+                <dd>Indra Era Vani</dd>
+              </div>
+              <div class="profile-meta-item">
+                <dt>Alamat Usaha</dt>
+                <dd>Jl. Pemali, RT 2 RW 5 Dukuh Salam, Kec. Slawi, Kab. Tegal</dd>
+              </div>
+              <div class="profile-meta-item">
+                <dt>Produk &amp; Layanan</dt>
+                <dd>Pyan Plafon Kulit Bambu, Gazebo, Furnitur, Konstruksi &amp; Souvenir</dd>
+              </div>
+            </dl>
+
+            <a class="btn btn-primary" href="katalog.html">
+              <span>Jelajahi Katalog Lengkap</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5B. SOSOK PENDIRI / OWNER (Editorial Dark Bamboo Monochrome)
+         ==================================================================== -->
+    <section class="founder-section" id="pendiri" aria-labelledby="founderHeading">
+      <div class="container">
+        <div class="founder-header">
+          <p class="founder-eyebrow">Sosok di Balik Karya</p>
+          <h2 class="founder-heading" id="founderHeading">Mengenal CEO PT. Bambu Wulung Art</h2>
+        </div>
+
+        <div class="founder-grid">
+          <div class="founder-portrait-frame">
+            <img
+              src="assets/images/profile/owner-indra-era-vani.jpg?v=2"
+              alt="Potret fine-art monokrom Indra Era Vani, CEO dan Pengrajin Utama PT. Bambu Wulung Art"
+              loading="lazy"
+              decoding="async"
+              data-fallback
+            />
+            <div class="founder-portrait-tag">
+              <strong>Indra Era Vani</strong>
+              <span>Desa Dukuh Salam, Slawi &bull; Tegal</span>
+            </div>
+          </div>
+
+          <div class="founder-bio">
+            <span class="founder-role-badge">CEO &amp; Pengrajin Utama</span>
+            <h3 class="founder-name">Indra Era Vani</h3>
+            <div class="founder-divider" aria-hidden="true"></div>
+            <blockquote class="founder-quote">
+              &ldquo;Berangkat dari keahlian anyaman bambu wulung di Desa Dukuh Salam, kami berupaya bangkit bersama para pengrajin dan generasi muda untuk membangun kemandirian ekonomi yang kokoh bagi kepentingan bersama.&rdquo;
+            </blockquote>
+            <p class="founder-subinfo">
+              Pengrajin anyaman bambu wulung &amp; kayu asal Desa Dukuh Salam, Kecamatan Slawi, Kabupaten Tegal. Melayani pembuatan pyan plafon kulit bambu, gazebo, furnitur, konstruksi bambu, hingga souvenir custom dengan komunikasi langsung bersama pemilik.
+            </p>
+            <button type="button" class="founder-cta-btn" data-wa-general>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Konsultasi Langsung via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. KATALOG PRODUK ("Koleksi Produk")
+         ==================================================================== -->
+    <section class="catalog-section" id="katalog" aria-labelledby="catalogHeading">
+      <!-- Ornamen siluet daun bambu samar sesuai referensi -->
+      <svg class="catalog-ornament catalog-ornament--top-right" viewBox="0 0 220 180" fill="currentColor" aria-hidden="true">
+        <path d="M210,10 C155,34 106,72 64,126" stroke="currentColor" stroke-width="2.5" fill="none" />
+        <path d="M168,30 C130,16 90,22 60,44 C98,48 134,46 168,30 Z" />
+        <path d="M138,60 C96,54 56,70 28,98 C72,94 110,82 138,60 Z" />
+        <path d="M180,68 C144,80 116,104 98,136 C134,122 162,98 180,68 Z" />
+      </svg>
+      <svg class="catalog-ornament catalog-ornament--bottom-left" viewBox="0 0 220 180" fill="currentColor" aria-hidden="true">
+        <path d="M210,10 C155,34 106,72 64,126" stroke="currentColor" stroke-width="2.5" fill="none" />
+        <path d="M168,30 C130,16 90,22 60,44 C98,48 134,46 168,30 Z" />
+        <path d="M138,60 C96,54 56,70 28,98 C72,94 110,82 138,60 Z" />
+      </svg>
+
+      <div class="container">
+        <div class="section-header">
+          <span class="section-accent-line" aria-hidden="true"></span>
+          <p class="section-eyebrow">Pilihan Utama</p>
+          <h2 class="section-title" id="catalogHeading">Produk Unggulan</h2>
+          <p class="section-subtitle">
+            Cuplikan karya pilihan PT. Bambu Wulung Art dari kategori gazebo, furnitur, konstruksi, hingga souvenir bambu.
+          </p>
+        </div>
+
+        <!-- Akses Cepat Kategori ke Halaman Katalog -->
+        <div class="catalog-filters" aria-label="Jelajahi kategori di halaman katalog">
+          <a class="filter-btn is-active" href="katalog.html">
+            <span>Semua Produk</span>
+            <span class="filter-count" id="homeTotalCount">69</span>
+          </a>
+          <a class="filter-btn" href="katalog.html?kategori=Gazebo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10 12 3l9 7"></path>
+              <path d="M6 10v10"></path>
+              <path d="M18 10v10"></path>
+              <path d="M3 20h18"></path>
+              <path d="M6 15h12"></path>
+            </svg>
+            <span>Gazebo</span>
+          </a>
+          <a class="filter-btn" href="katalog.html?kategori=Furnitur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path>
+              <path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"></path>
+              <path d="M5 18v2"></path>
+              <path d="M19 18v2"></path>
+            </svg>
+            <span>Furnitur</span>
+          </a>
+          <a class="filter-btn" href="katalog.html?kategori=Konstruksi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Konstruksi</span>
+          </a>
+          <a class="filter-btn" href="katalog.html?kategori=Pyan%20%26%20Plafon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="12" y1="3" x2="12" y2="21"></line>
+            </svg>
+            <span>Pyan &amp; Plafon</span>
+          </a>
+          <a class="filter-btn" href="katalog.html?kategori=Souvenir">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 12 20 22 4 22 4 12"></polyline>
+              <rect x="2" y="7" width="20" height="5"></rect>
+              <line x1="12" y1="22" x2="12" y2="7"></line>
+            </svg>
+            <span>Souvenir</span>
+          </a>
+        </div>
+
+        <!-- Grid 4 Produk Unggulan (Dirender dinamis oleh js/main.js) -->
+        <div class="catalog-grid" id="featuredCatalogGrid">
+          <div class="catalog-state" role="status">
+            <h3>Memuat Produk Unggulan...</h3>
+            <p>Mohon tunggu sebentar.</p>
+          </div>
+        </div>
+
+        <!-- Tombol Menuju Halaman Katalog Lengkap -->
+        <div class="catalog-load-more">
+          <a class="btn btn-primary" href="katalog.html" id="homeViewAllCatalogBtn">
+            <span>Lihat Semua Produk di Katalog</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. CARA MEMESAN
+         ==================================================================== -->
+    <section class="how-to-order-section" id="cara-memesan" aria-labelledby="howToOrderHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-accent-line" aria-hidden="true"></span>
+          <p class="section-eyebrow">Alur Pemesanan</p>
+          <h2 class="section-title" id="howToOrderHeading">Cara Memesan Produk</h2>
+          <p class="section-subtitle">
+            Pemesanan dilakukan langsung bersama pemilik PT. Bambu Wulung Art agar spesifikasi, ukuran, dan harga dapat didiskusikan secara jelas.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">01</span>
+            <h3 class="step-title">Pilih Produk yang Diinginkan</h3>
+            <p class="step-desc">
+              Telusuri katalog produk dan gunakan filter kategori untuk menemukan kerajinan, furnitur, gazebo, atau konstruksi bambu yang sesuai.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">02</span>
+            <h3 class="step-title">Lihat Detail Produk</h3>
+            <p class="step-desc">
+              Buka halaman detail produk untuk meninjau foto, deskripsi, bahan, serta informasi ketersediaan yang tersedia.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">03</span>
+            <h3 class="step-title">Hubungi Pemilik via WhatsApp</h3>
+            <p class="step-desc">
+              Tekan tombol WhatsApp pada halaman detail produk atau tombol Hubungi Kami untuk memulai percakapan dengan pesan otomatis.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">04</span>
+            <h3 class="step-title">Diskusikan &amp; Sepakati Pesanan</h3>
+            <p class="step-desc">
+              Diskusikan harga, ukuran, spesifikasi bahan, waktu pengerjaan, dan kesepakatan pemesanan secara langsung dengan pemilik.
+            </p>
+          </li>
+        </ol>
+
+        <div class="order-cta-box">
+          <p class="order-cta-note">
+            <strong>Informasi Penting:</strong> Website ini berfungsi sebagai profil usaha dan katalog digital. Seluruh komunikasi, negosiasi, kesepakatan, dan transaksi dilakukan secara langsung antara pelanggan dan pemilik PT. Bambu Wulung Art melalui WhatsApp.
+          </p>
+          <button type="button" class="btn btn-primary" data-wa-general>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Hubungi Kami</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. KONTAK
+         ==================================================================== -->
+    <section class="contact-section" id="kontak" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-accent-line" aria-hidden="true"></span>
+          <p class="section-eyebrow">Hubungi Kami</p>
+          <h2 class="section-title" id="contactHeading">Informasi Kontak Usaha</h2>
+          <p class="section-subtitle">
+            Punya pertanyaan seputar produk kerajinan bambu atau kebutuhan khusus? Silakan hubungi PT. Bambu Wulung Art.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3 style="font-size:1.45rem;">PT. Bambu Wulung Art</h3>
+            <ul class="contact-list">
+              <li class="contact-list-item">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Lokasi Usaha</span>
+                  <span class="contact-item-value" id="contactAddressValue">Slawi, Kabupaten Tegal, Jawa Tengah</span>
+                  <span class="contact-item-note" id="contactAddressNote">
+                    Alamat lengkap akan ditampilkan setelah konfirmasi publikasi dari pemilik UMKM.
+                  </span>
+                </div>
+              </li>
+
+              <li class="contact-list-item">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">WhatsApp Resmi</span>
+                  <span class="contact-item-value" id="contactWaValue">Menunggu konfirmasi nomor resmi pemilik</span>
+                  <span class="contact-item-note" id="contactWaNote">
+                    Konfigurasi nomor WhatsApp dikelola terpusat pada file js/config.js.
+                  </span>
+                </div>
+              </li>
+
+              <li class="contact-list-item">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Email Resmi</span>
+                  <span class="contact-item-value" id="contactEmailValue">
+                    <a href="mailto:bambuwulungart@gmail.com" style="text-decoration:underline;">bambuwulungart@gmail.com</a>
+                  </span>
+                </div>
+              </li>
+
+              <li class="contact-list-item">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Media Sosial</span>
+                  <span class="contact-item-value" id="contactSocialValue">Memuat...</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-cta-card">
+            <div>
+              <span class="contact-status-chip">
+                <span class="contact-status-dot" id="contactStatusDot" aria-hidden="true"></span>
+                <span id="contactStatusText">Mode Pratinjau (Menunggu Konfirmasi Nomor WA)</span>
+              </span>
+              <h3 style="margin-top:16px;">Konsultasi Produk &amp; Pemesanan</h3>
+              <p>
+                Ingin menanyakan ketersediaan produk, ukuran khusus gazebo, furnitur bambu, atau konstruksi bambu? Klik tombol di bawah untuk konsultasi umum melalui WhatsApp.
+              </p>
+            </div>
+
+            <button type="button" class="btn btn-whatsapp" data-wa-general>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Tanya Umum via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       9. FOOTER (Deep Bamboo Brown)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">PT. Bambu Wulung Art</p>
+          <p class="footer-brand-desc">
+            Kerajinan bambu lokal yang menghadirkan kehangatan alami dan kekuatan tradisional melalui furnitur, gazebo, konstruksi, dan karya bambu lainnya.
+          </p>
+          <p class="footer-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span id="footerLocationText">Slawi, Kabupaten Tegal, Jawa Tengah</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Menu Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil Usaha</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="#cara-memesan">Cara Memesan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kategori Produk</h3>
+          <ul class="footer-links">
+            <li><a href="katalog.html?kategori=Gazebo">Gazebo</a></li>
+            <li><a href="katalog.html?kategori=Furnitur">Furnitur</a></li>
+            <li><a href="katalog.html?kategori=Konstruksi">Konstruksi</a></li>
+            <li><a href="katalog.html?kategori=Pyan%20%26%20Plafon">Pyan &amp; Plafon</a></li>
+            <li><a href="katalog.html?kategori=Souvenir">Souvenir</a></li>
+            <li><a href="katalog.html?kategori=Lainnya">Lainnya</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kontak</h3>
+          <div class="footer-contact-items">
+            <button type="button" class="footer-wa-btn" data-wa-general>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span id="footerWaLabel">0857 4079 5471</span>
+            </button>
+            <div id="footerEmailContainer"></div>
+            <div id="footerSocialContainer"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; PT. Bambu Wulung Art. Hak Cipta Dilindungi.</p>
+        <p>Kerajinan Bambu &bull; Slawi, Kabupaten Tegal, Jawa Tengah</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL PRATINJAU DRAF PESAN WHATSAPP (Jika nomor belum dikonfirmasi)
+       ====================================================================== -->
+  <div
+    class="wa-modal-backdrop"
+    id="waModalBackdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="waModalTitle"
+    aria-hidden="true"
+  >
+    <div class="wa-modal">
+      <div class="wa-modal-header">
+        <h3 id="waModalTitle">Pratinjau Draf Pesan WhatsApp</h3>
+        <button type="button" class="wa-modal-close" id="waModalClose" aria-label="Tutup pratinjau">&times;</button>
+      </div>
+      <div class="wa-modal-body">
+        <p class="wa-modal-notice">
+          Nomor WhatsApp resmi PT. Bambu Wulung Art belum dikonfirmasi untuk publikasi di website. Pratinjau di bawah menunjukkan pesan otomatis yang siap dikirim begitu nomor resmi diaktifkan pada <code>js/config.js</code>.
+        </p>
+
+        <span class="wa-preview-label">Draf Pesan Otomatis</span>
+        <div class="wa-preview-bubble" id="waModalMessage"></div>
+
+        <span class="wa-preview-label">Format Tautan wa.me (Encode URI)</span>
+        <div class="wa-preview-url" id="waModalUrl"></div>
+
+        <div class="wa-modal-actions">
+          <span class="copy-feedback" id="waCopyFeedback" aria-live="polite"></span>
+          <button type="button" class="btn btn-outline-dark" id="waModalCloseSecondary">Tutup</button>
+          <button type="button" class="btn btn-whatsapp" id="waCopyBtn">Salin Draf Pesan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
