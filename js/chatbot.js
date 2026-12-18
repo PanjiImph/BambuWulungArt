@@ -170,7 +170,7 @@
     const groqCfg = cfg.groqAI || {};
     const configKey = typeof groqCfg.apiKey === "string" ? groqCfg.apiKey.trim() : "";
     const configModel = typeof groqCfg.model === "string" ? groqCfg.model.trim() : "";
-    const proxyUrl = typeof groqCfg.proxyUrl === "string" ? groqCfg.proxyUrl.trim() : "";
+    const proxyUrl = typeof groqCfg.proxyUrl === "string" ? groqCfg.proxyUrl.trim() : "/api/chat";
 
     return {
       botName: groqCfg.botName || "Bambu Wulung AI",
@@ -325,6 +325,7 @@
 
   async function requestGroqReply(historyMessages) {
     const groq = getGroqConfig();
+
     if (!groq.proxyUrl && !groq.apiKey) {
       const err = new Error("MISSING_API_KEY");
       err.code = "MISSING_API_KEY";
@@ -800,14 +801,11 @@
       const isReady = Boolean(groq.apiKey || groq.proxyUrl);
       const lang = getSiteLang();
 
-      bubbleDot.classList.toggle("is-unconfigured", !isReady);
-      statusDot.classList.toggle("is-unconfigured", !isReady);
+     
 
-      if (isReady) {
+      
         statusLabel.textContent = lang === "en" ? "Groq AI • Online" : "Groq AI • Siap Melayani";
-      } else {
-        statusLabel.textContent = lang === "en" ? "Service Unavailable" : "Layanan Belum Aktif";
-      }
+      
     }
 
     /* --- 4. Render & Riwayat Pesan --- */

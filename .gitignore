@@ -1,5 +1,11 @@
+# Mengabaikan folder dependencies yang berat
 node_modules/
+bambu-wulung-art/node_modules/
+
+# Mengabaikan file rahasia / environment variables
 .env
-.env.*
-!.env.example
-dist/
+.env.local
+
+# Mengabaikan file config lokal yang berisi API Key Chatbot
+js/config.js
+bambu-wulung-art/js/config.js
